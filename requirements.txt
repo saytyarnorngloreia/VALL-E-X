@@ -16,7 +16,7 @@ jieba
 eng_to_ipa
 openai-whisper
 matplotlib
-gradio==3.41.2
+gradio==6.7.0
 nltk
 sudachipy
 sudachidict_core
